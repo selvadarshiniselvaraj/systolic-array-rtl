@@ -26,7 +26,7 @@ int main(int argc, char** argv) {
 
     vluint64_t time_ps = 0;
 
-   
+
     int A[2][2] = {{1, 2}, {3, 4}};
     int B[2][2] = {{5, 6}, {7, 8}};
 
@@ -36,7 +36,7 @@ int main(int argc, char** argv) {
         {A[1][0]*B[0][0] + A[1][1]*B[1][0], A[1][0]*B[0][1] + A[1][1]*B[1][1]}
     };
 
-    
+
     top->rst = 1;
     top->clk = 0;
     top->a0_in = 0; top->a1_in = 0;
